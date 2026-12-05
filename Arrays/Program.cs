@@ -28,3 +28,6 @@ int[] arr2= {20, 67, 78, 12, 99, 87, 55};
 int secondLargest = SecondLargest.SecondLargestWithoutSorting(arr2);
 
 Console.WriteLine($"Second largest number is {secondLargest}");
+
+var result = LargestAndSmallest.LargestAndSmallestNumberFromArray([10, 5, 20, 3]);
+Console.WriteLine($"Largest: {result.Largest}, Smallest: {result.Smallest}");
