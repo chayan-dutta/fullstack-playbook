@@ -31,3 +31,17 @@ Console.WriteLine($"Second largest number is {secondLargest}");
 
 var result = LargestAndSmallest.LargestAndSmallestNumberFromArray([10, 5, 20, 3]);
 Console.WriteLine($"Largest: {result.Largest}, Smallest: {result.Smallest}");
+
+
+var reversed = ReverseAnArray.Reverse(arr2);
+PrintArray<int>(reversed);
+
+
+static void PrintArray<T>(T[] arr)
+{
+    Console.WriteLine();
+    foreach(T item in arr)
+    {
+        Console.Write(item + " ");
+    }
+}
