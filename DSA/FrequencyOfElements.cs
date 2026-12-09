@@ -1,4 +1,4 @@
-﻿namespace Arrays;
+﻿namespace DSA;
 
 public class FrequencyOfElements
 {

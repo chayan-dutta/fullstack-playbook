@@ -1,5 +1,5 @@
 ﻿
-namespace Arrays;
+namespace DSA;
 
 /// <summary>
 /// Provides methods to perform array reversal operations.
