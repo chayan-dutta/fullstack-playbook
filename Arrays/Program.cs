@@ -36,6 +36,10 @@ Console.WriteLine($"Largest: {result.Largest}, Smallest: {result.Smallest}");
 var reversed = ReverseAnArray.Reverse(arr2);
 PrintArray<int>(reversed);
 
+var duplicates = FindDuplicate.DuplicateNumbers(arr);
+Console.WriteLine("The duplicate numbers are");
+PrintArray(duplicates);
+
 
 static void PrintArray<T>(T[] arr)
 {
