@@ -12,5 +12,5 @@ The goal of this repository is to strengthen problem-solving skills, build a dee
 - **Backend:** .NET, ASP.NET Core, Web API
 - **Frontend:** React, Angular, JavaScript, TypeScript
 - **Database:** SQL, PostgreSQL
-- **Problem Solving:** Data Structures and Algorithms (DSA)
+- **Problem Solving:** Data Structures and Algorithms (Arrays)
 - **Architecture:** System Design, Design Patterns, SOLID Principles

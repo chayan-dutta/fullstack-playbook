@@ -1,5 +1,5 @@
 ﻿
-using DSA;
+using Arrays;
 using Fundamentals;
 
 int[] arr = { 1, 2, 33, 2, 44, 2, 5, 6, 33, 55, 55, 9, 10, 11 };

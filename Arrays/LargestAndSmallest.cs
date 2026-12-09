@@ -1,4 +1,4 @@
-﻿namespace DSA;
+﻿namespace Arrays;
 
 /// <summary>
 /// Provides methods for common array operations.
