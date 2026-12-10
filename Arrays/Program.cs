@@ -2,7 +2,7 @@
 using Arrays;
 using Fundamentals;
 
-int[] arr = { 1, 2, 33, 2, 44, 2, 5, 6, 33, 55, 55, 9, 10, 11 };
+int[] arr = { 1, 2, 33, 2, 44, 2, 5, 6, 33, 55, 55, 9, 10, 11, 4 };
 
 // Using Dictionary
 var frequency = FrequencyOfElements.FrequencyOfElementsInArray(arr);
@@ -41,6 +41,10 @@ Console.WriteLine("The duplicate numbers are");
 PrintArray(duplicates);
 
 
+var twoIndices = TwoSumLeetCode1.IndicesOfTarget(arr, 10);
+Console.WriteLine("Indices are:");
+PrintArray(twoIndices);
+
 static void PrintArray<T>(T[] arr)
 {
     Console.WriteLine();
@@ -48,4 +52,5 @@ static void PrintArray<T>(T[] arr)
     {
         Console.Write(item + " ");
     }
+    Console.WriteLine();
 }
