@@ -16,3 +16,10 @@ Console.WriteLine(isPalindromeNum);
 int tobeCalculatedFact = 5;
 BigInteger factorial = Factorial.FactorialOfNumber(tobeCalculatedFact);
 Console.WriteLine("Factorial of {0} is {1}", tobeCalculatedFact, factorial);
+
+Console.WriteLine("Enter the number of Fibonacci terms:");
+
+if (int.TryParse(Console.ReadLine(), out int n))
+    Fibonacci.PrintFibonacciUptoN(n);
+else
+    Console.WriteLine("Invalid input! Please enter a valid number.");
