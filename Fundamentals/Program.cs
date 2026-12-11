@@ -23,3 +23,20 @@ if (int.TryParse(Console.ReadLine(), out int n))
     Fibonacci.PrintFibonacciUptoN(n);
 else
     Console.WriteLine("Invalid input! Please enter a valid number.");
+
+
+//Amstrong number
+Console.WriteLine();
+Console.WriteLine("Enter a number to check Armstrong number");
+if (int.TryParse(Console.ReadLine(), out int num))
+{
+    bool result = ArmstrongNumber.IsArmstrongNumber(num);
+
+    Console.WriteLine(result
+        ? $"{num} is an Armstrong Number."
+        : $"{num} is NOT an Armstrong Number.");
+}
+else
+{
+    Console.WriteLine("Invalid input! Please enter a valid number.");
+}
