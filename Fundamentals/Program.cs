@@ -40,3 +40,19 @@ else
 {
     Console.WriteLine("Invalid input! Please enter a valid number.");
 }
+
+
+// Palindrome number check
+Console.WriteLine();
+Console.WriteLine("Enter a number to check if it is a palindrome:");
+if (int.TryParse(Console.ReadLine(), out int palindromeNum))
+{
+    bool isPalindrome = PalindromeNumber.IsPalindromeNumber(palindromeNum);
+    Console.WriteLine(isPalindrome
+        ? $"{palindromeNum} is a Palindrome Number."
+        : $"{palindromeNum} is NOT a Palindrome Number.");
+}
+else
+{
+    Console.WriteLine("Invalid input! Please enter a valid number.");
+}
